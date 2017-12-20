@@ -1,1 +1,1 @@
-Welcome to the Infrastructure_Documentation wiki!
+Welcome to the Infrastructure Documentation wiki!
